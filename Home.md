@@ -4,7 +4,7 @@ Welcome to the hello-world wiki!
 - list 2
 > 인용문
 
-```
+```Java
 public class HelloJava {
     public static void main(String[] args) {
         System.out.println("Hello, Java!");
